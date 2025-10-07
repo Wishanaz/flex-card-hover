@@ -8,7 +8,42 @@ html,
 body {
 height: 100%;
 width: 100%;
+scroll-behavior: smooth;
 }
+nav {
+  width: 100%;
+  background-color: #314D36;
+  color: #FFFFEC;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1vw 3vw;
+  border-bottom: 2px solid #F1E4C3;
+}
+
+nav h2 {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.8vw;
+  font-weight: 600;
+}
+
+nav ul {
+  display: flex;
+  gap: 2vw;
+  list-style: none;
+}
+
+nav ul li a {
+  color: #FFFFEC;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #F1E4C3;
+}
+
 
 #main{
     width: 100%;
@@ -82,4 +117,23 @@ width: 100%;
 .card:hover .info {
   bottom: 0;
   /* background: linear-gradient(transparent,rgba(34, 59, 34, 0.85) ); */
+}
+footer {
+  width: 100%;
+  text-align: center;
+  padding: 1vw 0;
+  background-color: #314D36;
+  color: #FFFFEC;
+  font-size: 1vw;
+  letter-spacing: 0.5px;
+  border-top: 2px solid #F1E4C3;
+}
+
+footer span {
+  font-weight: 600;
+  color: #F1E4C3;
+}
+
+footer p {
+  margin: 0;
 }
